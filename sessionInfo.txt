@@ -1,0 +1,5 @@
+# PLACEHOLDER -- not yet generated from a real run.
+#
+# run_all.R overwrites this file at the end of every run with the output of
+# sessionInfo(). Run the pipeline once and commit the version it produces, so
+# readers can see the exact R and package versions behind the published results.

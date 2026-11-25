@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the software and the paper."
+title: "PrimateIntegration: analysis pipeline for Penna et al. (2026)"
+abstract: >-
+  Comparative quantitative-genetics pipeline for 57 genus-level phenotypic
+  covariance matrices of the primate cranium: Krzanowski shared subspace,
+  EigenTensor Decomposition, disparity through time, random skewers,
+  evolvability statistics, modularity tests and reconstructed selection
+  gradients.
+type: software
+license: MIT
+repository-code: "https://github.com/MachadoFA/PrimateIntegration"
+authors:
+  - family-names: Penna
+    given-names: Anna
+  - family-names: Melo
+    given-names: Diogo
+  - family-names: Martin
+    given-names: Bruce S.
+  - family-names: Simon
+    given-names: Monique N.
+  - family-names: Rossoni
+    given-names: Daniela M.
+  - family-names: Costa
+    given-names: Barbara A.
+  - family-names: Garcia
+    given-names: Guilherme
+  - family-names: de Oliveira
+    given-names: Felipe B.
+  - family-names: Marroig
+    given-names: Gabriel
+  - family-names: Machado
+    given-names: Fabio A.
+    email: fabio.machado@okstate.edu
+preferred-citation:
+  type: article
+  title: >-
+    Conserved covariance structure underlies 60 million years of morphological
+    diversification in primates
+  journal: "Proceedings of the National Academy of Sciences"
+  year: 2026
+  authors:
+    - family-names: Penna
+      given-names: Anna
+    - family-names: Melo
+      given-names: Diogo
+    - family-names: Martin
+      given-names: Bruce S.
+    - family-names: Simon
+      given-names: Monique N.
+    - family-names: Rossoni
+      given-names: Daniela M.
+    - family-names: Costa
+      given-names: Barbara A.
+    - family-names: Garcia
+      given-names: Guilherme
+    - family-names: de Oliveira
+      given-names: Felipe B.
+    - family-names: Marroig
+      given-names: Gabriel
+    - family-names: Machado
+      given-names: Fabio A.
+  # doi: 10.1073/pnas.XXXXXXXXXX   # fill in on acceptance

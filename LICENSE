@@ -1,0 +1,50 @@
+This repository contains both software and data, released under different terms.
+
+================================================================================
+CODE  --  everything under R/, _ux/ and run_all.R
+MIT License
+================================================================================
+
+Copyright (c) 2026 Anna Penna, Diogo Melo, Bruce S. Martin, Monique N. Simon,
+Daniela M. Rossoni, Barbara A. Costa, Guilherme Garcia, Felipe B. de Oliveira,
+Gabriel Marroig and Fabio A. Machado
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+DATA  --  data/PrimateIntegration_base.RData
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+================================================================================
+
+Copyright (c) 2026 the authors listed above.
+
+This data set is licensed under CC BY 4.0. You are free to share and adapt it
+for any purpose, including commercially, provided you give appropriate credit
+by citing:
+
+  Penna, A., Melo, D., Martin, B.S., Simon, M.N., Rossoni, D.M., Costa, B.A.,
+  Garcia, G., de Oliveira, F.B., Marroig, G. & Machado, F.A. (2026). Conserved
+  covariance structure underlies 60 million years of morphological
+  diversification in primates. Proceedings of the National Academy of Sciences.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/
+
+The body mass, generation length and effective population size fields in
+`bm_data` are redistributed from Kuderna et al. (2023, Science 380:906-913) and
+remain subject to that work's terms; please cite it alongside this repository.
