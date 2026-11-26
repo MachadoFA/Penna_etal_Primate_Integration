@@ -7,8 +7,8 @@ Analysis code for
 > (2026). Conserved covariance structure underlies 60 million years of
 > morphological diversification in primates.** *PNAS.*
 
-Everything needed to reproduce Figures 1–4, Table 1, Figures S1–S9,
-Tables S1/S3/S4/S5 and Dataset S2 is in this repository. There is one entry
+Everything needed to analyze the data and reproduce Figures 1–4, Table 1, Figures S1–S9,
+Tables S1/S3/S4/S5 are in this repository. There is one entry
 point and one data file.
 
 ---
