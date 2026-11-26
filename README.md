@@ -4,12 +4,10 @@ Analysis code for
 
 > **Penna, A., Melo, D., Martin, B. S., Simon, M. N., Rossoni, D. M.,
 > Costa, B. A., Garcia, G., de Oliveira, F. B., Marroig, G. & Machado, F. A.
-> (2026). Conserved covariance structure underlies 60 million years of
-> morphological diversification in primates.** *PNAS.*
+> (2026). Conserved covariance structure underlies 60 million years of morphological diversification \newline in primates.** *PNAS.*
 
 Everything needed to reproduce Figures 1–4, Table 1, Figures S1–S9,
-Tables S1/S3/S4/S5 and Dataset S2 is in this repository. There is one entry
-point and one data file.
+and Tables S1/S3/S4/S5 is in this repository.
 
 ---
 
@@ -33,8 +31,8 @@ source("run_all.R")
 ```
 
 **Timings.** On 20 cores, stage 04 (Krzanowski, 1000 randomisations) and
-stage 10 (PCMFit + contsimmap over 100 trees) dominate and take hours. Every
-other stage is minutes.
+stage 10 (PCMFit + contsimmap over 100 trees) can take hours. Every
+other stage takes only minutes.
 
 ### Packages
 
@@ -65,7 +63,7 @@ the published results; `run_all.R` rewrites it at the end of every run.
 ├── output/                    everything the pipeline writes (git-ignored)
 │   ├── cache/                 intermediate results
 │   ├── figures/               Figures 1–4
-│   ├── figures_SI/            Figures S1–S9, Dataset S2
+│   ├── figures_SI/            Figures S1–S9
 │   └── tables/                Table 1, Tables S1/S3/S4/S5, text statistics
 ├── CITATION.cff
 ├── LICENSE                    MIT (code) + CC BY 4.0 (data)
@@ -134,12 +132,7 @@ strepsirrhines and tarsiers, 213 specimens without sex or species dropped,
 76 genera, of which 57 have ≥ 40 specimens.
 
 The log-transformed trait matrices and the two PCAs are *not* stored: `prcomp()`
-is deterministic, so `R/02_base.R` recomputes them in five lines and the file
-stays half the size.
-
-The specimen-level measurements and the Newick trees are published separately as
-SI Dataset S1 (`Primaset.RData`), together with the full landmark coordinates.
-
+is deterministic, so `R/02_base.R` recomputes them.
 ---
 
 ## Global parameters
@@ -164,37 +157,6 @@ comparison) and `PI$species_VE_from_genus` (see note 3 below).
 
 ---
 
-## Notes on the published analysis
-
-These are places where the code that produced the published results does
-something a reader might not expect from the text. They are reproduced as they
-were run, not silently corrected, and each is marked with a `## NOTE:` at the
-point in the code where it matters.
-
-1. **Species means before the model fit.** The original call was
-   `as.matrix(scale(means[, -1]), scale = FALSE)`. The `scale` argument lands on
-   `as.matrix()`, not on `scale()`, so the columns are centred *and*
-   standardised before projection. `R/10_selection.R` reproduces this, because
-   the rates, contrasts and selection gradients were all estimated that way.
-
-2. **Scaling of Omega.** In `R/10_selection.R` the observed Omega is divided by
-   the number of traits (37) while the isotropic null divides by the number of
-   branches. This constant offset was present in the published run; read the
-   `## NOTE:` there before comparing absolute eigenvalues in Fig. S9.
-
-3. **Measurement error per species.** The original code looked species names up
-   in a genus-indexed list, so no species ever matched and every one received
-   the unscaled pooled within-group matrix — which is also the conservative
-   maximum-error assumption the SI describes. That is the default;
-   `PI$species_VE_from_genus <- TRUE` gives the genus-specific version.
-
-Two wording mismatches in the published captions: Fig. 3 calls its x-axis a
-Mahalanobis distance, while the code and the Methods use a Euclidean distance on
-size-free mean shapes (`R/09_divergence.R`); and Table S5 says "first 15 axes"
-while the run used `PI$dims = 10`, which is why the EigenTensor Decomposition
-returns 55 eigentensors.
-
----
 
 ## Citing
 
