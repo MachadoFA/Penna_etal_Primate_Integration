@@ -4,7 +4,7 @@ Analysis code for
 
 > **Penna, A., Melo, D., Martin, B. S., Simon, M. N., Rossoni, D. M.,
 > Costa, B. A., Garcia, G., de Oliveira, F. B., Marroig, G. & Machado, F. A.
-> (2026). Conserved covariance structure underlies 60 million years of morphological diversification \newline in primates.** *PNAS.*
+> (2027). Congruence between modularity and selection underlies the stability of cranial covariance across 60 million years of primate evolution.** *PNAS.*
 
 Everything needed to reproduce Figures 1–4, Table 1, Figures S1–S9,
 and Tables S1/S3/S4/S5 is in this repository.
