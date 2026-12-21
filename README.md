@@ -7,7 +7,7 @@ Analysis code for
 > (2027). Congruence between modularity and selection underlies the stability of cranial covariance across 60 million years of primate evolution.** *PNAS.*
 
 Everything needed to reproduce Figures 1–4, Table 1, Figures S1–S9,
-and Tables S1/S3/S4/S5 is in this repository.
+and Tables S1-S5 is in this repository.
 
 ---
 
@@ -129,7 +129,7 @@ records is described in the Methods and the SI: sex collapsed for
 strepsirrhines and tarsiers, 213 specimens without sex or species dropped,
 *Nycticebus* subspecies elevated, male *Semnopithecus entellus* omitted and
 *S. dussumieri* folded into it. The result is 9,860 specimens, 305 species and
-76 genera, of which 57 have ≥ 40 specimens.
+76 genera, of which 57 have ≥ 40 specimens and were used to estimate genus-level P matrices.
 
 The log-transformed trait matrices and the two PCAs are *not* stored: `prcomp()`
 is deterministic, so `R/02_base.R` recomputes them.
